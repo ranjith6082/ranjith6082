@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ranjithkrishna11/"><img src="https://img.shields.io/badge/LinkedIn-ranjithkrishna11-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:akurathiranjith11@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://drive.google.com/file/d/1J1B3z3korOFt6P_KA9ZOYKcSfja5e4Ro/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-10B981?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="https://drive.google.com/file/d/14BFPhF-GfQuZQOyL57A0v2QpRqxi5bGS/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-10B981?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
 </p>
 
 ### `$ kubectl get pods --all-namespaces`
