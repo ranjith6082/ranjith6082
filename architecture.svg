@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <defs>
+    <style>
+      .m{font-family:'Cascadia Code','Fira Code',Consolas,'Courier New',monospace}
+      .s{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .lbl{fill:#e6edf3;font-size:14px;font-weight:700}
+      .sub{fill:#8b949e;font-size:11px}
+      .cap{font-size:11px;font-weight:700;letter-spacing:1.5px}
+      .flow{stroke-dasharray:5 7;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-24}}
+    </style>
+    <marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9z" fill="#58a6ff"/></marker>
+    <marker id="g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9z" fill="#3fb950"/></marker>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="1200" height="560" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <text x="30" y="42" class="s" font-size="20" font-weight="800" fill="#f8fafc">ShopNow · cloud architecture</text>
+  <g transform="translate(352,25)"><rect width="112" height="24" rx="12" fill="#422006" stroke="#a16207"/><text x="56" y="16" text-anchor="middle" class="s" font-size="11" font-weight="800" fill="#fbbf24">IN PROGRESS</text></g>
+
+  <!-- Users and DNS -->
+  <g class="s">
+    <g transform="translate(30,150)"><rect width="110" height="62" rx="10" fill="#161b22" stroke="#58a6ff"/>
+      <circle cx="26" cy="24" r="8" fill="none" stroke="#58a6ff" stroke-width="2"/><path d="M12 48c2-10 26-10 28 0" fill="none" stroke="#58a6ff" stroke-width="2"/>
+      <text x="74" y="30" text-anchor="middle" class="lbl">Users</text><text x="74" y="47" text-anchor="middle" class="sub">browser</text></g>
+    <g transform="translate(170,150)"><rect width="110" height="62" rx="10" fill="#161b22" stroke="#a371f7"/>
+      <text x="55" y="30" text-anchor="middle" class="lbl">Route 53</text><text x="55" y="47" text-anchor="middle" class="sub">DNS</text></g>
+  </g>
+
+  <!-- AWS cloud -->
+  <rect x="310" y="70" width="580" height="300" rx="14" fill="#11161d" stroke="#f0883e" stroke-width="1.5"/>
+  <text x="326" y="92" class="s cap" fill="#f0883e">AWS CLOUD · ap-south-1</text>
+  <rect x="326" y="102" width="548" height="254" rx="10" fill="none" stroke="#3fb950" stroke-dasharray="6 5"/>
+  <text x="340" y="122" class="s cap" fill="#3fb950">VPC</text>
+
+  <!-- public subnet -->
+  <rect x="342" y="130" width="516" height="62" rx="8" fill="#0f2a1b" fill-opacity="0.6" stroke="#238636" stroke-opacity="0.6"/>
+  <text x="352" y="146" class="s sub">public subnet</text>
+  <g class="s"><g transform="translate(430,138)"><rect width="140" height="46" rx="8" fill="#161b22" stroke="#a371f7"/>
+    <text x="70" y="21" text-anchor="middle" class="lbl">Load Balancer</text><text x="70" y="37" text-anchor="middle" class="sub">ALB · HTTPS</text></g>
+  <g transform="translate(700,138)"><rect width="140" height="46" rx="8" fill="#161b22" stroke="#6e7681"/>
+    <text x="70" y="21" text-anchor="middle" class="lbl">NAT Gateway</text><text x="70" y="37" text-anchor="middle" class="sub">outbound only</text></g></g>
+
+  <!-- private subnet -->
+  <rect x="342" y="204" width="516" height="140" rx="8" fill="#0c1d33" fill-opacity="0.6" stroke="#1f6feb" stroke-opacity="0.6"/>
+  <text x="352" y="220" class="s sub">private subnet</text>
+  <rect x="356" y="228" width="340" height="104" rx="10" fill="#0d1117" stroke="#326ce5" stroke-width="1.5"/>
+  <text x="370" y="248" class="s cap" fill="#79a6ff">AMAZON EKS · KUBERNETES</text>
+  <g class="m" font-size="12">
+    <g transform="translate(370,262)"><rect width="96" height="54" rx="8" fill="#132f5c" stroke="#326ce5"/><text x="48" y="24" text-anchor="middle" fill="#e6edf3">frontend</text><text x="48" y="42" text-anchor="middle" fill="#3fb950">● 2 pods</text></g>
+    <g transform="translate(478,262)"><rect width="96" height="54" rx="8" fill="#132f5c" stroke="#326ce5"/><text x="48" y="24" text-anchor="middle" fill="#e6edf3">backend</text><text x="48" y="42" text-anchor="middle" fill="#3fb950">● 3 pods</text></g>
+    <g transform="translate(586,262)"><rect width="96" height="54" rx="8" fill="#132f5c" stroke="#326ce5"/><text x="48" y="24" text-anchor="middle" fill="#e6edf3">cart</text><text x="48" y="42" text-anchor="middle" fill="#3fb950">● 2 pods</text></g>
+  </g>
+  <g class="s" transform="translate(716,246)"><rect width="126" height="70" rx="10" fill="#161b22" stroke="#1f6feb"/>
+    <ellipse cx="63" cy="20" rx="22" ry="6" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+    <text x="63" y="44" text-anchor="middle" class="lbl">Amazon RDS</text><text x="63" y="60" text-anchor="middle" class="sub">MySQL</text></g>
+
+  <!-- traffic arrows -->
+  <g stroke="#58a6ff" stroke-width="2" fill="none">
+    <path class="flow" d="M140 181H164" marker-end="url(#a)"/>
+    <path class="flow" d="M280 181H310V161H424" marker-end="url(#a)"/>
+    <path class="flow" d="M500 184V256" marker-end="url(#a)"/>
+    <path class="flow" d="M696 281H710" marker-end="url(#a)"/>
+  </g>
+  <circle r="5" fill="#79c0ff" filter="url(#glow)"><animateMotion dur="3s" repeatCount="indefinite" path="M140 181H310V161H500V256"/></circle>
+
+  <!-- right side: observability + IaC -->
+  <g class="s">
+    <g transform="translate(930,70)"><rect width="240" height="140" rx="12" fill="#161b22" stroke="#e6522c"/>
+      <text x="16" y="24" class="cap" fill="#ff7b72">OBSERVABILITY</text>
+      <text x="16" y="56" class="lbl">Prometheus</text><text x="130" y="56" class="sub">metrics</text>
+      <text x="16" y="84" class="lbl">Grafana</text><text x="130" y="84" class="sub">dashboards</text>
+      <text x="16" y="112" class="lbl">ELK Stack</text><text x="130" y="112" class="sub">logs</text></g>
+    <g transform="translate(930,230)"><rect width="240" height="140" rx="12" fill="#161b22" stroke="#7b42bc"/>
+      <text x="16" y="24" class="cap" fill="#d2a8ff">INFRASTRUCTURE AS CODE</text>
+      <text x="16" y="56" class="lbl">Terraform</text><text x="130" y="56" class="sub">builds AWS</text>
+      <text x="16" y="84" class="lbl">Ansible</text><text x="130" y="84" class="sub">configures</text>
+      <text x="16" y="112" class="lbl">Helm</text><text x="130" y="112" class="sub">K8s packages</text></g>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path class="flow" d="M890 140H926" stroke="#ff7b72" marker-end="url(#g)"/>
+    <path class="flow" d="M930 300H896" stroke="#d2a8ff" marker-end="url(#g)"/>
+  </g>
+
+  <!-- CI/CD lane -->
+  <text x="30" y="412" class="s cap" fill="#3fb950">CI/CD · EVERY GIT PUSH</text>
+  <g class="s">
+    <g transform="translate(30,426)"><rect width="140" height="56" rx="10" fill="#161b22" stroke="#f0883e"/><text x="70" y="24" text-anchor="middle" class="lbl">GitHub</text><text x="70" y="42" text-anchor="middle" class="sub">source code</text></g>
+    <g transform="translate(200,426)"><rect width="140" height="56" rx="10" fill="#161b22" stroke="#f85149"/><text x="70" y="24" text-anchor="middle" class="lbl">Jenkins</text><text x="70" y="42" text-anchor="middle" class="sub">build · Maven</text></g>
+    <g transform="translate(370,426)"><rect width="140" height="56" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="70" y="24" text-anchor="middle" class="lbl">SonarQube</text><text x="70" y="42" text-anchor="middle" class="sub">code quality</text></g>
+    <g transform="translate(540,426)"><rect width="140" height="56" rx="10" fill="#161b22" stroke="#1f6feb"/><text x="70" y="24" text-anchor="middle" class="lbl">Docker</text><text x="70" y="42" text-anchor="middle" class="sub">image · Trivy scan</text></g>
+    <g transform="translate(710,426)"><rect width="140" height="56" rx="10" fill="#161b22" stroke="#f0883e"/><text x="70" y="24" text-anchor="middle" class="lbl">Amazon ECR</text><text x="70" y="42" text-anchor="middle" class="sub">image registry</text></g>
+    <g transform="translate(880,426)"><rect width="140" height="56" rx="10" fill="#161b22" stroke="#ef7b4d"/><text x="70" y="24" text-anchor="middle" class="lbl">Argo CD</text><text x="70" y="42" text-anchor="middle" class="sub">GitOps deploy</text></g>
+  </g>
+  <g stroke="#3fb950" stroke-width="2" fill="none">
+    <path class="flow" d="M170 454H196" marker-end="url(#g)"/>
+    <path class="flow" d="M340 454H366" marker-end="url(#g)"/>
+    <path class="flow" d="M510 454H536" marker-end="url(#g)"/>
+    <path class="flow" d="M680 454H706" marker-end="url(#g)"/>
+    <path class="flow" d="M850 454H876" marker-end="url(#g)"/>
+    <path class="flow" d="M1020 454H1060V392H600V336" marker-end="url(#g)"/>
+  </g>
+  <text x="1068" y="420" class="s sub">sync to EKS</text>
+  <circle r="5" fill="#56d364" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M100 454H1060V392H600V336"/></circle>
+
+  <text x="600" y="530" text-anchor="middle" class="m" font-size="12" fill="#6e7681">git push → build → scan → package → store → deploy → observe · all automated</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset="1" stop-color="#0f1d3a"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+      <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <clipPath id="card"><rect x="700" y="40" width="460" height="280" rx="14"/></clipPath>
+    <style>
+      .m{font-family:'Cascadia Code','Fira Code',Consolas,'Courier New',monospace}
+      .s{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+      .pulse{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#dots)"/>
+  <!-- scanning line -->
+  <rect x="0" y="0" width="1200" height="2" fill="#22d3ee" opacity="0.15">
+    <animate attributeName="y" values="0;358;0" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- LEFT -->
+  <g transform="translate(56,0)">
+    <g transform="translate(0,54)">
+      <rect width="232" height="28" rx="14" fill="#052e16" stroke="#16a34a"/>
+      <circle cx="18" cy="14" r="5" fill="#22c55e" class="pulse"/>
+      <text x="32" y="19" class="m" font-size="13" fill="#86efac">deploying: ranjith v1.0</text>
+    </g>
+    <text x="0" y="140" class="s" font-size="50" font-weight="800" fill="#f8fafc">Ranjith Krishna</text>
+    <text x="0" y="196" class="s" font-size="50" font-weight="800" fill="#f8fafc">Akurathi</text>
+    <text x="0" y="244" class="s" font-size="30" font-weight="700" fill="url(#t)">DevOps Engineer</text>
+    <text x="0" y="282" class="m" font-size="15" fill="#94a3b8">&gt; I turn manual work into pipelines<tspan class="blink" fill="#22d3ee">_</tspan></text>
+    <text x="0" y="314" class="m" font-size="13" fill="#64748b">build → test → ship → observe → repeat</text>
+  </g>
+
+  <!-- RIGHT: workflow run card -->
+  <g clip-path="url(#card)">
+    <rect x="700" y="40" width="460" height="280" fill="#0d1117"/>
+    <rect x="700" y="40" width="460" height="46" fill="#161b22"/>
+  </g>
+  <rect x="700" y="40" width="460" height="280" rx="14" fill="none" stroke="#30363d"/>
+  <g transform="translate(722,69)">
+    <circle cx="6" cy="-5" r="7" fill="none" stroke="#eab308" stroke-width="2.5" stroke-dasharray="30 14">
+      <animateTransform attributeName="transform" type="rotate" from="0 6 -5" to="360 6 -5" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="22" y="0" class="m" font-size="14" font-weight="700" fill="#e6edf3">career.yml</text>
+    <text x="118" y="0" class="m" font-size="12" fill="#8b949e">· run #2026 · branch: main</text>
+  </g>
+
+  <g class="m" font-size="14">
+    <!-- job rows -->
+    <g transform="translate(724,116)">
+      <circle cx="8" cy="-5" r="8" fill="#238636"/><path d="M4 -5l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/>
+      <text x="26" y="0" fill="#e6edf3">setup-linux</text><text x="262" y="0" fill="#8b949e">bash · networking</text>
+    </g>
+    <g transform="translate(724,148)">
+      <circle cx="8" cy="-5" r="8" fill="#238636"/><path d="M4 -5l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/>
+      <text x="26" y="0" fill="#e6edf3">version-control</text><text x="262" y="0" fill="#8b949e">git · github</text>
+    </g>
+    <g transform="translate(724,180)">
+      <circle cx="8" cy="-5" r="7" fill="none" stroke="#eab308" stroke-width="2.5" stroke-dasharray="30 14">
+        <animateTransform attributeName="transform" type="rotate" from="0 8 -5" to="360 8 -5" dur="1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="0" fill="#fde68a">provision-cloud</text><text x="262" y="0" fill="#eab308">aws · running</text>
+    </g>
+    <g transform="translate(724,212)">
+      <circle cx="8" cy="-5" r="7" fill="none" stroke="#6e7681" stroke-width="2"/>
+      <text x="26" y="0" fill="#8b949e">build-containers</text><text x="262" y="0" fill="#6e7681">docker · queued</text>
+    </g>
+    <g transform="translate(724,244)">
+      <circle cx="8" cy="-5" r="7" fill="none" stroke="#6e7681" stroke-width="2"/>
+      <text x="26" y="0" fill="#8b949e">deploy-to-k8s</text><text x="262" y="0" fill="#6e7681">k8s · queued</text>
+    </g>
+    <g transform="translate(724,276)">
+      <circle cx="8" cy="-5" r="7" fill="none" stroke="#6e7681" stroke-width="2"/>
+      <text x="26" y="0" fill="#8b949e">observe-everything</text><text x="262" y="0" fill="#6e7681">grafana · queued</text>
+    </g>
+  </g>
+
+  <!-- progress bar -->
+  <rect x="724" y="296" width="412" height="6" rx="3" fill="#21262d"/>
+  <rect x="724" y="296" width="0" height="6" rx="3" fill="url(#bar)">
+    <animate attributeName="width" values="0;170;170" keyTimes="0;0.6;1" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
