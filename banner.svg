@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0b2545"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="loop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono{font-family:'Cascadia Code','Fira Code',Consolas,'Courier New',monospace}
+      .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .tag{fill:#94a3b8;font-size:15px}
+      .stage{fill:#cbd5e1;font-size:12px;font-weight:600;letter-spacing:1px}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+
+  <!-- Left: identity -->
+  <text x="60" y="78" class="mono" font-size="17" fill="#34d399">$ kubectl describe engineer ranjith<tspan class="cursor" fill="#34d399">▌</tspan></text>
+  <text x="60" y="140" class="sans" font-size="46" font-weight="700" fill="#f8fafc">Ranjith Krishna Akurathi</text>
+  <text x="60" y="192" class="sans" font-size="34" font-weight="700" fill="url(#title)">DevOps Engineer</text>
+  <text x="60" y="228" class="sans tag">Cloud · Automation · CI/CD · Containers · Infrastructure as Code</text>
+
+  <!-- tool chips -->
+  <g class="mono" font-size="13" font-weight="600">
+    <g transform="translate(60,252)"><rect width="66" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="33" y="20" text-anchor="middle" fill="#fbbf24">Linux</text></g>
+    <g transform="translate(134,252)"><rect width="52" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="26" y="20" text-anchor="middle" fill="#f97316">Git</text></g>
+    <g transform="translate(194,252)"><rect width="56" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="28" y="20" text-anchor="middle" fill="#fb923c">AWS</text></g>
+    <g transform="translate(258,252)"><rect width="76" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="38" y="20" text-anchor="middle" fill="#38bdf8">Docker</text></g>
+    <g transform="translate(342,252)"><rect width="80" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="40" y="20" text-anchor="middle" fill="#f87171">Jenkins</text></g>
+    <g transform="translate(430,252)"><rect width="100" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="50" y="20" text-anchor="middle" fill="#818cf8">Kubernetes</text></g>
+    <g transform="translate(538,252)"><rect width="96" height="30" rx="15" fill="#1e293b" stroke="#334155"/><text x="48" y="20" text-anchor="middle" fill="#a78bfa">Terraform</text></g>
+  </g>
+
+  <!-- Right: DevOps infinity loop -->
+  <g transform="translate(0,0)">
+    <path id="inf" d="M930 165 C970 95,1070 95,1070 165 C1070 235,970 235,930 165 C890 95,790 95,790 165 C790 235,890 235,930 165 Z"
+          fill="none" stroke="url(#loop)" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+    <path d="M930 165 C970 95,1070 95,1070 165 C1070 235,970 235,930 165 C890 95,790 95,790 165 C790 235,890 235,930 165 Z"
+          fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-140" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <circle r="8" fill="#ffffff" filter="url(#glow)">
+      <animateMotion dur="6s" repeatCount="indefinite"
+        path="M930 165 C970 95,1070 95,1070 165 C1070 235,970 235,930 165 C890 95,790 95,790 165 C790 235,890 235,930 165 Z"/>
+    </circle>
+
+    <text x="845" y="172" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#38bdf8">DEV</text>
+    <text x="1015" y="172" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#34d399">OPS</text>
+
+    <g class="sans stage">
+      <text x="790" y="92" text-anchor="middle">PLAN</text>
+      <text x="740" y="170" text-anchor="middle">CODE</text>
+      <text x="790" y="252" text-anchor="middle">BUILD</text>
+      <text x="905" y="252" text-anchor="middle">TEST</text>
+      <text x="955" y="92" text-anchor="middle">RELEASE</text>
+      <text x="1070" y="92" text-anchor="middle">DEPLOY</text>
+      <text x="1128" y="170" text-anchor="middle">OPERATE</text>
+      <text x="1070" y="252" text-anchor="middle">MONITOR</text>
+    </g>
+  </g>
+</svg>
