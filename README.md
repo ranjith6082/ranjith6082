@@ -1,114 +1,83 @@
-![logo](https://github.com/ranjith6082/ranjith6082/blob/main/ranjith.png)
-
-<!-- Animated typing -->
+<!-- Header banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=0e75b6&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B,+I'm+Ranjith+Krishna!;DevOps+%7C+Cloud+%7C+Linux+%7C+Automation;I+build+small+tasks+and+learn+every+day+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:10b981&height=200&section=header&text=Ranjith%20Krishna%20Akurathi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20DevOps%20%26%20Cloud%20Engineer&descAlignY=58&descSize=18" alt="Ranjith Krishna Akurathi" width="100%"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Ranjith Krishna</h1>
-<h3 align="center">DevOps & Cloud Engineer — I like simple solutions that work 🚀</h3>
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
+<!-- Typing animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Linux+%7C+Git+%7C+AWS+%7C+Automation;Learning+DevOps+by+building+real+projects;Open+to+DevOps+%2F+Cloud+fresher+roles" alt="Typing animation"/>
+</p>
+
+<!-- Contact badges -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/ranjithkrishna11/"><img src="https://img.shields.io/badge/LinkedIn-Ranjith%20Krishna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:akurathiranjith11@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://drive.google.com/file/d/1J1B3z3korOFt6P_KA9ZOYKcSfja5e4Ro/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-10B981?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+</p>
+
+---
+
+## 👋 About me
+
+- 🚀 Aspiring **DevOps Engineer** who learns by building things end to end.
+- 🛠️ Currently building **ShopNow**, a complete DevOps project on AWS, from code to deployment to monitoring.
+- 📝 I write short notes on Linux, Git and AWS while I learn, and share them here.
+- 🤝 Open to **DevOps / Cloud fresher roles** and to collaborating on learning projects.
+- 📫 Reach me at **akurathiranjith11@gmail.com**
+
+---
+
+## 🧰 Tech stack
+
+**Working with**
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ranjith6082&label=Profile%20views&color=0e75b6&style=flat" alt="ranjith6082" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,aws,python&perline=7" alt="Linux, Ubuntu, Bash, Git, GitHub, AWS, Python"/>
 </p>
 
----
+**Learning next**
 
-### 🌱 About Me  
-- 🌱 Learning **DevOps & Cloud** every day.  
-- 💡 I work with **Linux, Networking, Git, Python & AWS**.  
-- 🧑‍💻 My projects: **https://github.com/ranjith6082?tab=repositories**  
-- ✍️ I write short notes about tools and tips on DevOps & Cloud.  
-- 📫 Contact: **akurathiranjith11@gmail.com**  
-- 📄 Resume: https://drive.google.com/file/d/1J1B3z3korOFt6P_KA9ZOYKcSfja5e4Ro/view?usp=sharing
-
----
-
-### ✨ Quick Links
 <p align="left">
-  <a href="https://github.com/ranjith6082">
-    <img src="https://img.shields.io/badge/GitHub-ranjith6082-181717?style=for-the-badge&logo=github" alt="github"/>
-  </a>
-  <a href="https://linkedin.com/in/ranjithkrishna11">
-    <img src="https://img.shields.io/badge/LinkedIn-Ranjith%20Krishna-0A66C2?style=for-the-badge&logo=linkedin" alt="linkedin"/>
-  </a>
-  <a href="mailto:akurathiranjith11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-7B61FF?style=for-the-badge&logo=gmail" alt="email"/>
-  </a>
-  <a href="https://github.com/ranjith6082?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-Explore-10B981?style=for-the-badge&logo=github" alt="projects"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,kubernetes,terraform,ansible,prometheus,grafana&perline=8" alt="Docker, Jenkins, GitHub Actions, Kubernetes, Terraform, Ansible, Prometheus, Grafana"/>
 </p>
 
 ---
 
-### 🛠️ Skills — DevOps & Cloud
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="72" height="72" alt="AWS" title="AWS" style="margin-right:12px"/>
-  </a>
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="72" height="72" alt="Docker" title="Docker" style="margin-right:12px"/>
-  </a>
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="72" height="72" alt="Kubernetes" title="Kubernetes" style="margin-right:12px"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="72" height="72" alt="Python" title="Python" style="margin-right:12px"/>
-  </a>
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="72" height="72" alt="Git" title="Git" style="margin-right:12px"/>
-  </a>
-  <a href="https://www.linux.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="72" height="72" alt="Linux" title="Linux" style="margin-right:12px"/>
-  </a>
-  <a href="https://www.mysql.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="72" height="72" alt="MySQL" title="MySQL" style="margin-right:12px"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="72" height="72" alt="Postgres" title="Postgres" style="margin-right:12px"/>
-  </a>
-  <a href="https://www.jenkins.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="72" height="72" alt="Jenkins" title="Jenkins" style="margin-right:12px"/>
-  </a>
-  <a href="https://spring.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="72" height="72" alt="Spring" title="Spring" style="margin-right:12px"/>
-  </a>
+## 📂 Projects
+
+| Project | What it does | Tools | Status |
+|---|---|---|---|
+| **ShopNow** | End-to-end DevOps pipeline for an e-commerce app: build, test, containerise, deploy on AWS and monitor | Linux, Git, Jenkins, Docker, Kubernetes, Terraform, AWS | 🚧 In progress |
+
+> More projects coming soon — see all my work in **[Repositories](https://github.com/ranjith6082?tab=repositories)**.
+
+---
+
+## 🗺️ My DevOps roadmap
+
+- [ ] Linux basics and commands
+- [ ] Git and GitHub
+- [ ] Bash scripting
+- [ ] AWS core services (EC2, S3, IAM, VPC)
+- [ ] Docker
+- [ ] CI/CD with Jenkins and GitHub Actions
+- [ ] Kubernetes
+- [ ] Terraform and Ansible
+- [ ] Monitoring with Prometheus and Grafana
+
+---
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ranjith6082&theme=default&hide_border=true" alt="GitHub streak"/>
 </p>
 
----
-
-### 🔎 What I build (short list)
-- Small scripts to automate server tasks (Bash / Python).  
-- CI/CD pipelines with Jenkins + Docker + Kubernetes.  
-- Infra experiments on AWS (EC2, S3, IAM, CloudFormation/Terraform basics).  
-- Networking & troubleshooting labs to learn real fixes.
-
----
-
-### 📂 Featured Projects
-- **automation-scripts** — small Bash/Python tools to save time.  
-- **ci-cd-pipelines** — demo Jenkins pipelines + Docker builds.  
-- **aws-playground** — experiments with EC2, S3 and simple infra templates.  
-(Find all projects: https://github.com/ranjith6082?tab=repositories)
-
----
-
-### 📊 GitHub Stats
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ranjith6082&show_icons=true&layout=compact" alt="top languages" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ranjith6082&show_icons=true" alt="github stats" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ranjith6082&theme=minimal&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
 </p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ranjith6082" alt="streak" /></p>
-
----
-
-### ✨ Want changes?
-If you want, I can:
-- Make a **dark-mode** version (colors for dark backgrounds).  
-- Make **icons larger** or show them in a grid with labels.  
-- Add a **Projects showcase** section with repo cards and short descriptions.  
-
-Tell me which one and I will update it quickly!
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:0e75b6&height=110&section=footer" width="100%" alt=""/>
+</p>
